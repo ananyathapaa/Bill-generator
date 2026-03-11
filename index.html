@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cafe Bill Generator</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <h1>Cafe Bill Generator</h1>
+
+    <div class="container">
+      <div>
+        <h2>Menu</h2>
+        <div id="menu"></div>
+      </div>
+
+      <div class="bill">
+        <h2>Your Order</h2>
+        <div id="bill"></div>
+
+        <div class="total">
+          Total: <span>₹<span id="total">0</span></span>
+        </div>
+
+        <button id="payBtn">Generate Bill</button>
+      </div>
+    </div>
+
+    <div class="modal-overlay" id="modalOverlay">
+      <div class="modal">
+        <h3 id="modalTitle">Notice</h3>
+        <p id="modalMessage">Message goes here.</p>
+        <button class="close-modal-btn" onclick="closeModal()">OK</button>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
